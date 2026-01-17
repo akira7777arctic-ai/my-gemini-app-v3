@@ -1,0 +1,5 @@
+{
+  "name": "MediInsight AI",
+  "description": "Geminiを搭載した医療情報特化型アプリケーション。最新のニュース更新、根拠に基づく検索、清潔感のあるプロフェッショナルなインターフェースを提供します。",
+  "requestFramePermissions": []
+}
